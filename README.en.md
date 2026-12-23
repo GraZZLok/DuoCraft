@@ -17,7 +17,7 @@ A free Minecraft launcher by **GraZZLok**. No ads, no subscriptions, no third-pa
 ## Features
 
 - **Two players, one PC.** Two copies of the game, each player with their own keyboard and mouse (or gamepad). On two monitors or on one screen: side by side or top and bottom.
-- **Online.** Play with friends over the internet, up to 5 players, with a room list.
+- **Online.** Play with friends over the internet with a code, no Hamachi or Radmin: a lobby of up to 8 players including the host, with chat and everyone's ping.
 - **Packs.** Any game version with the Fabric, NeoForge or Forge loader.
 - **Modrinth catalog.** Mods, shaders, texture packs, data packs and modpacks, with filters and a “My PC” setting.
 - **Move in from other launchers.** Packs, worlds and nicknames come over; the originals stay where they are.
