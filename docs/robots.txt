@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://grazzlok.github.io/DuoCraft/sitemap.xml

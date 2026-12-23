@@ -1,6 +1,18 @@
-# DuoCraft
+<p align="center"><a href="https://grazzlok.github.io/DuoCraft/"><img src="docs/img/logo.png" alt="DuoCraft" width="420"></a></p>
+
+<p align="center"><b>Русский</b> · <a href="README.en.md">English</a></p>
+
+<p align="center">
+  <a href="https://github.com/GraZZLok/DuoCraft/releases/latest/download/DuoCraft.exe"><b>⬇ Скачать DuoCraft для Windows</b></a> ·
+  <a href="https://grazzlok.github.io/DuoCraft/">Сайт</a> ·
+  <a href="https://github.com/GraZZLok/DuoCraft/releases">Все версии</a>
+</p>
+
+# DuoCraft — лаунчер Minecraft для игры вдвоём
 
 Бесплатный лаунчер Minecraft от **GraZZLok**. Без рекламы, без подписок и без чужого кода.
+
+<p align="center"><img src="docs/img/ru-duo.png" alt="Окно DuoCraft: игра вдвоём на одном компьютере" width="820"></p>
 
 ## Возможности
 
@@ -16,7 +28,7 @@
 
 ## Установка
 
-1. Скачайте `DuoCraft.exe` из раздела [Releases](https://github.com/GraZZLok/DuoCraft/releases/latest).
+1. Скачайте [`DuoCraft.exe`](https://github.com/GraZZLok/DuoCraft/releases/latest/download/DuoCraft.exe).
 2. Запустите его и выберите папку для игры. Всё хранится только в ней.
 3. Играйте.
 
@@ -27,3 +39,7 @@
 ## Удаление
 
 «Настройки» → «Удалить DuoCraft…», или через «Установленные приложения» Windows. Сборки и миры удаляются, только если отметить это галочкой.
+
+---
+
+<sub>Не является официальным продуктом Minecraft. Не одобрено и не связано с Mojang или Microsoft.</sub>
